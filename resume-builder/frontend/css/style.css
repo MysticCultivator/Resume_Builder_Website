@@ -1,0 +1,59 @@
+:root {
+  --brand: #4f46e5;
+  --brand-dark: #4338ca;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.btn-primary {
+  background: var(--brand);
+  color: #fff;
+  transition: background 0.15s ease;
+}
+.btn-primary:hover { background: var(--brand-dark); }
+
+.btn-secondary {
+  background: #f3f4f6;
+  color: #111827;
+  transition: background 0.15s ease;
+}
+.btn-secondary:hover { background: #e5e7eb; }
+
+.form-input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+  outline: none;
+}
+.form-input:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.15);
+}
+
+/* --- Resume preview / print styles --- */
+#resumePreview {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #1f2937;
+}
+#resumePreview h1 { font-family: 'Inter', sans-serif; }
+
+@media print {
+  body * { visibility: hidden; }
+  #resumePreview, #resumePreview * { visibility: visible; }
+  #resumePreview {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+}
